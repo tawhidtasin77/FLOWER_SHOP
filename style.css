@@ -1,0 +1,134 @@
+/* common css */
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #F5F8FF;
+}
+.container{
+    width: 1280px;
+    margin: 0 auto;
+}
+ul li{
+    list-style-type: none;
+}
+ul li a{
+    text-decoration: none;
+    color: black;
+}
+/* common css */
+
+/* nav-bar */
+.nav{
+    font-family: "Inter", sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.nav ul{
+    display: flex;
+    align-items: center;
+    column-gap: 60px;
+}
+.nav ul li a{
+    color: #8987A1;
+    transition: 0.5s;
+}
+.nav ul li a:hover{
+    color: black;
+    font-weight: bolder;
+}
+#cart-list{
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+}
+#cart-list a{
+    color: black;
+}
+.nav-left img{
+
+    width: 135px;
+}
+/* nav-bar */
+
+/* banner */
+.banner-root{
+    font-family: "Noto Serif", serif;
+    margin-top: 210px;
+}
+.banner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.banner-left{
+    margin-top: 50px;
+}
+.banner-left h1{
+    font-size: 65px;
+    font-weight: bold;
+}
+.banner-left p{
+    color: rgb(114, 110, 110);
+    font-size: 22px;
+    padding-right: 125px;
+    
+}
+/* banner */
+
+/* plants-root */
+.plants-root{
+    margin-top: 120px;
+}
+.plants{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Inter", sans-serif;
+}
+.plants h2{
+    font-size: 50px;
+    font-weight: bold;
+    font-family: "Noto Serif", serif;
+}
+.plants p{
+    color: rgb(114, 110, 110);
+    font-size: 22px;
+    padding: 0 220px;
+    margin: 20px 0;
+    text-align: center;
+}
+.cards-root{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 35px 0;
+    gap: 25px;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 22px;
+    /* justify-content: center; */
+}
+.name-price span{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 22px;
+}
+.card button{
+    width: 100%;
+    color: white;
+    background-color: #E95A08;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    padding: 12px 0;
+}
+/* plants-root */
