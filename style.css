@@ -17,6 +17,16 @@ ul li a{
     text-decoration: none;
     color: black;
 }
+h2,h3{
+    font-family: "Noto Serif", serif;
+}
+p,a,button{
+    font-family: "Inter", sans-serif;
+}
+p{
+    font-size: 22px;
+    color: rgb(114, 110, 110);
+}
 /* common css */
 
 /* nav-bar */
@@ -72,8 +82,6 @@ ul li a{
     font-weight: bold;
 }
 .banner-left p{
-    color: rgb(114, 110, 110);
-    font-size: 22px;
     padding-right: 125px;
     
 }
@@ -96,8 +104,6 @@ ul li a{
     font-family: "Noto Serif", serif;
 }
 .plants p{
-    color: rgb(114, 110, 110);
-    font-size: 22px;
     padding: 0 220px;
     margin: 20px 0;
     text-align: center;
@@ -105,16 +111,21 @@ ul li a{
 .cards-root{
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
+    justify-content: space-between;
     margin: 35px 0;
-    gap: 25px;
+    gap: 60px;
 }
 .card{
     display: flex;
     flex-direction: column;
     align-items: center;
-    row-gap: 22px;
+    /* row-gap: 22px; */
+    /* column-gap: 30px; */
     /* justify-content: center; */
+    transition: 0.3s;
+}
+.card:hover{
+    transform: scale(1.05);
 }
 .name-price span{
     display: flex;
@@ -132,3 +143,289 @@ ul li a{
     padding: 12px 0;
 }
 /* plants-root */
+
+/* plants_lover */
+.plants-lover{
+    display: flex;
+    margin-top: 170px;
+    position: relative;
+}
+.plants-lover-right{
+    padding: 20px 0px 20px 60px;
+}
+.plants-lover-right h2{
+    font-family: "Noto Serif", serif;
+    font-size: 50px;
+    font-weight: bold;
+    padding-right: 120p;
+}
+.plants-lover-right ul{
+    padding-left: 30px;
+}
+.plants-lover-right ul li{
+    font-family: "Inter", sans-serif;
+    list-style-type: disc;
+    color: rgb(114, 110, 110);
+    margin-top: 15px;
+    font-size: 22px;
+}
+
+.badge{
+    position: absolute;
+    top: -135px;
+    left: 340px;
+    animation: spin 6s linear infinite;
+}
+
+@keyframes spin{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+/* plants_lover */
+
+/* latest-deals */
+.latest-deals-root{
+    /* margin: 90px; */
+}
+.latest-deals{
+    margin: 100px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+   
+}
+.latest-deals h2{
+    font-size: 50px;
+    font-weight: bold;
+}
+.latest-deals p{
+    text-align: center;
+    padding: 10px 150px;
+}
+/* latest-deals */
+
+/* offers */
+.offers{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    /* border: 2px solid black; */
+}
+.offers-left{
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+    width: 100%;
+    row-gap: 24px;
+}
+.offers-left img{
+    width: 408px;
+    border-radius: 15px;
+}
+.sixtyOff{
+    position: relative;
+}
+.thirtyOff{
+    position: relative;
+}
+.sixtyDeals{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    /* align-items: center; */
+    row-gap: 10px;
+    text-align: center;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+.sixtyDeals a{
+    color: white;
+}
+.thirtyDeals{
+    color: white;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    /* align-items: center; */
+    row-gap: 10px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+.thirtyDeals a{
+    color: white;
+}
+.offers-right picture img{
+    width: 845px;
+    border-radius: 15px;
+    /* height: 475px; */
+}
+.offers-right{
+    position: relative;
+    transition: 0.2s;
+}
+.twintyfiveOff{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   position: absolute;
+   color: white;
+   row-gap: 10px;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+}
+.twintyfiveOff h3{
+    font-size: 40px;
+    font-weight: bold;
+}
+.twintyfiveOff a{
+    color: white;
+    font-size: 28px;
+    font-weight: 500px;
+}
+
+/* offers */
+
+/* bunch */
+.bunch-root{
+    background-image: url("images/bunch.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 533px;
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bunch{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.bunch h2{
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+}
+.bunchInt{
+    display: flex;
+    align-items: center;
+    margin: 20px;
+}
+.inp{
+    width: 540px;
+    padding: 11px 10px;
+    font-size: 15px;
+    /* border-radius: 0; */
+    border: none;
+}
+.bunch button{
+    padding: 10px 40px;
+    margin: 0;
+    border: none;
+    font-size: 16px;
+    font-weight: 500;
+    color: white;
+    background-color: #E95A08;
+}
+/* bunch */
+
+/* footer  */
+footer{
+    margin: 80px 0 50px 0;
+}
+.foot{
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+}
+.footerLogo{
+    width: 350px;
+}
+.footerLogo p{
+    margin: 12px 0;
+}
+.links ul li{
+    margin-bottom: 30px;
+}
+.links a{
+    color: #8987A1;
+    /* transition: 0.5s; */
+}
+.links a:hover{
+    color: black;
+    text-decoration: underline;
+    text-shadow: 0 0 1px black;
+}
+.services ul li{
+    margin-bottom: 20px;
+}
+.services a{
+    color: #8987A1;
+}
+.services a:hover{
+    color: black;
+    text-decoration: underline;
+    text-shadow: 0 0 1px black;
+}
+.media{
+    display: flex;
+    text-align: center;
+}
+.media a{
+    margin-right: 30px;
+}
+/* .media i{
+    font-size: 36px;
+} */
+.icon1 div{
+    /* display: inline; */
+    padding: 6px;
+    border-radius: 50%;
+    background-color: blue;
+}
+.icon1{
+    color: white;
+    border-radius: 50%;
+    font-size: 25px;
+}
+.icon2{
+    /* padding: 9px 5px; */
+    color: black;
+    font-size: 36px;
+}
+.icon3{
+    /* padding: 9px 5px; */
+    color: blue;
+    font-size: 36px;
+}
+.icon4{
+    color: white;
+    font-size: 25px;
+}
+.icon4 div{
+    padding: 6px;
+    border-radius: 50%;
+    background-color: red;
+}
+.iconZ{
+    transition: 0.1s;
+}
+.iconZ:hover{
+    transform: scale(1.2);
+}
+/* footer  */
